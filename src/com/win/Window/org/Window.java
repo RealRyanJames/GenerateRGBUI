@@ -6,6 +6,12 @@ import java.awt.*;
 
 public class Window extends JFrame {
 
+    void SetBackground(JButton button) {
+
+        button.setBackground(Color.BLACK);
+        button.setForeground(Color.white);
+    }
+
     public Window() {
 
         setTitle("Random Color Solver");
@@ -13,7 +19,8 @@ public class Window extends JFrame {
 
         var pane = (JPanel) getContentPane();
         pane.add(button, BorderLayout.SOUTH);
-        button.setBorder(new EmptyBorder(5, 5, 5, 5));
+        button.setBorder(new EmptyBorder(10, 10, 10, 10));
+        SetBackground(button);
 
         setResizable(false);
         button.setFocusPainted(false);
