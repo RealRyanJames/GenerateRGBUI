@@ -1,0 +1,15 @@
+name: Work Flow
+
+on:
+  push:
+    branches:
+      - main
+
+jobs:
+  j:
+    name: "First Job"
+    steps:
+      - name: "Run Task"
+        run: javac IFunctions.java
+        shell: bash
+    runs-on: "ubuntu-latest"

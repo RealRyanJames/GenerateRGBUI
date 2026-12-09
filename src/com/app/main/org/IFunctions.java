@@ -1,4 +1,4 @@
-import com.win.Window.org.Window;
+import  com.win.Window.org.Window;
 
 import javax.swing.*;
 import java.awt.*;
