@@ -14,12 +14,16 @@ public class Window extends JFrame {
 
     public Window() {
 
+        int SIZE = 10 * 2;
+
         setTitle("Random Color Solver");
         JButton button = new JButton("Generate");
 
+        int SIZES = (SIZE / 2) + 7;
+
         var pane = (JPanel) getContentPane();
         pane.add(button, BorderLayout.SOUTH);
-        button.setBorder(new EmptyBorder(10, 10, 10, 10));
+        button.setBorder(new EmptyBorder(SIZES, SIZES, SIZES, SIZES));
         SetBackground(button);
 
         setResizable(false);

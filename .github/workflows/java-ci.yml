@@ -1,0 +1,14 @@
+jobs:
+  build:
+    steps:
+      - uses: ""
+        with:
+          java-version: "27"
+      - run: java com.app.main.org/Main.java
+    runs-on: "ubuntu-latest"
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches:
+      - main
