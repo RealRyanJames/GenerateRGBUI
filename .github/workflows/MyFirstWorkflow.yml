@@ -10,6 +10,6 @@ jobs:
     name: "First Job"
     steps:
       - name: "Run Task"
-        run: javac IFunctions.java
+        run: javac src/com.main.org/IFunctions.java
         shell: bash
     runs-on: "ubuntu-latest"
