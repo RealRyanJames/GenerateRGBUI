@@ -1,7 +1,7 @@
 jobs:
   build:
     steps:
-      - uses: "java"
+      - uses: actions/checkout@v3
         with:
           java-version: "27"
       - run: java com.app.main.org/Main.java
