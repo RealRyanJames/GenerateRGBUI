@@ -1,28 +1,25 @@
-package com.app.main.org;
-
 import com.win.Window.org.Window;
+
+import javax.swing.*;
+import java.awt.*;
 
 @FunctionalInterface
 public interface IFunctions {
     void newWindow();
 }
+void main() {
 
-class Main {
-
-    void main() {
-
-        if (callable()) {
-            IFunctions win = Window::new;
-            win.newWindow();
-        }
+    if (callable()) {
+        IFunctions win = Window::new;
+        win.newWindow();
     }
+}
 
-    record Win(boolean isShown) {
-    }
+record Win(boolean isShown) {
+}
 
-    boolean callable() {
+boolean callable() {
 
-        Win win = new Win(true);
-        return win.isShown();
-    }
+    Win win = new Win(true);
+    return win.isShown();
 }
